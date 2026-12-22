@@ -7,7 +7,7 @@ SIMRA Raza– Data Preprocessing
 6. Feature selection
 7. Splitting data into training and testing set
 
-member 2 
+
 Hafsa Shafiq -Model Evaluation & Comparison
 Assigned work:
 1. Model evaluation
