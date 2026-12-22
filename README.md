@@ -6,6 +6,8 @@ Assigned work:
 4. Training both models
 5. Testing both models
 6. Generating house price predictions
+
+member 2 
 Hafsa Shafiq -Model Evaluation & Comparison
 Assigned work:
 1. Model evaluation
